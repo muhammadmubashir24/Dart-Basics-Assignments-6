@@ -110,7 +110,6 @@ void main() {
   print("Q10: Enter a string:");
   String input = stdin.readLineSync()!;
 
-  // Check if the string is empty
   if (input.isEmpty) {
     print("The string is empty.");
   } else {
